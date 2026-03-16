@@ -1,0 +1,37 @@
+{
+  "name": "maroon-theme-todo-app",
+  "version": "1.0.0",
+  "description": "A beautiful todo application with a maroon-themed dark UI",
+  "main": "frontend/index.html",
+  "scripts": {
+    "start": "npx serve frontend",
+    "dev": "npx serve -l 3000 frontend",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "todo",
+    "javascript",
+    "html",
+    "css",
+    "dark-theme",
+    "maroon",
+    "frontend"
+  ],
+  "author": "Todo App Developer",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/maroon-theme-todo-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/username/maroon-theme-todo-app/issues"
+  },
+  "homepage": "https://github.com/username/maroon-theme-todo-app#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
